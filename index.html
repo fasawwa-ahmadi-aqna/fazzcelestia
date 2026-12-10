@@ -257,7 +257,7 @@
       align-items: center;
       justify-content: center;
       padding: 20px 0 70px;
-      overflow: visible;
+      overflow: hidden;
     }
 
     .orbit-center {
@@ -1299,7 +1299,7 @@
       const { ring1Radius, ring2Radius, isMobile } = computeOrbitRadii();
       orbitSystem.style.setProperty('--ring-1-diameter', (ring1Radius * 2) + 'px');
       orbitSystem.style.setProperty('--ring-2-diameter', (ring2Radius * 2) + 'px');
-      const neededHeight = ring2Radius * 2 + (isMobile ? 40 : 100);
+      const neededHeight = ring2Radius * 2 + (isMobile ? 70 : 120);
       orbitSystem.style.minHeight = neededHeight + 'px';
       orbitInner.innerHTML = '';
       const ring1Menus = orbitMenus.filter(m => m.ring === 1);
